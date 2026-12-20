@@ -1,7 +1,8 @@
 Changelog
 =========
 
-- :bug:`- major` Parse an order line without ``yourSku``, which S&S leaves out when no cross reference is set up.
+- :release:`1.0.1 <21st October 2026>`
+- :bug:`-` Parse an order line without ``yourSku``, which S&S leaves out when no cross reference is set up.
   ``OrderLine.your_sku`` is now ``None`` then. Placing an order raised a ``ValidationError`` after S&S had placed
   it.
 - :release:`1.0.0 <29th September 2026>`
