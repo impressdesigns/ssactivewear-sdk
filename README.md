@@ -13,3 +13,7 @@ for product in ss.get_products(styles="Gildan 5000", warehouses=["IL", "KS"]):
 
 Documentation, including the places where the published S&S documentation is wrong, is at
 https://impressdesigns.github.io/ssactivewear-sdk/.
+
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers setup, pull requests and releases; [AGENTS.md](AGENTS.md) holds the checks, invariants and layout.
