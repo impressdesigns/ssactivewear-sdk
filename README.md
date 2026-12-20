@@ -12,4 +12,4 @@ for product in ss.get_products(styles="Gildan 5000", warehouses=["IL", "KS"]):
 ```
 
 Documentation, including the places where the published S&S documentation is wrong, is at
-https://impressdesigns.dev/ssactivewear-sdk/.
+https://impressdesigns.github.io/ssactivewear-sdk/.
