@@ -1,6 +1,8 @@
 Changelog
 =========
 
+- :support:`-` Build with ``flit_core``, the PyPA build backend, instead of ``uv_build``, so the sdist and wheel carry the ``LICENSE`` file
+
 - :release:`1.0.1 <21st October 2026>`
 - :bug:`-` Parse an order line without ``yourSku``, which S&S leaves out when no cross reference is set up.
   ``OrderLine.your_sku`` is now ``None`` then. Placing an order raised a ``ValidationError`` after S&S had placed
