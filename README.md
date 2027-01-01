@@ -1,7 +1,15 @@
 # S&S Activewear SDK
 
-A typed wrapper for the [S&S Activewear API](https://api.ssactivewear.com/V2/): catalog, inventory, orders,
+A typed Python client for the [S&S Activewear API](https://api.ssactivewear.com/V2/): catalog, inventory, orders,
 invoices, returns, cross references, days in transit, and tracking.
+
+## Install
+
+```sh
+uv add idi-ssactivewear-sdk
+```
+
+## Quick start
 
 ```python
 from ssactivewear_sdk import SSActivewear
